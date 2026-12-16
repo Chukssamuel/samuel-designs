@@ -216,6 +216,20 @@ figcaption b{color:var(--pinstrong);font-weight:700}
 figure{margin:0}
 
 .overview{transform:rotate(-.5deg);margin-top:clamp(36px,5vw,60px)}
+.lead-case{display:grid;grid-template-columns:minmax(270px,5fr) 7fr;gap:clamp(36px,5vw,72px);align-items:start;margin-bottom:clamp(72px,9vw,120px)}
+.lead-case .meta{position:sticky;top:108px;margin:6px 4px 0}
+.lead-case h3{font-size:clamp(2.3rem,4.4vw,3.6rem)}
+.lead-case .line{font-size:1.12rem;max-width:44ch}
+.lead-case .pin{transform:rotate(-.4deg)}
+.lead-list{list-style:none;margin:30px 0 0;padding:0;border-top:1px solid var(--hair)}
+.lead-list li{display:flex;justify-content:space-between;gap:18px;padding:14px 2px;border-bottom:1px solid var(--hair-soft);font-size:.98rem}
+.lead-list b{font-weight:700;white-space:nowrap}
+.lead-list span{color:var(--stone);text-align:right}
+@media(max-width:860px){
+  .lead-case{grid-template-columns:1fr;gap:34px}
+  .lead-case .meta{position:static}
+  .lead-case .line{max-width:56ch}
+}
 .work-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(44px,6vw,84px) clamp(28px,4vw,56px);align-items:start}
 .work-item .meta{margin:0 4px 22px}
 .work-item .no{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--accent-text);font-size:1.35rem}
@@ -372,26 +386,33 @@ dialog#lightbox::backdrop{background:rgba(32,17,5,.97)}
         <p>Not one-off flyers. Each board is one brand held to one look across everything it needed to say. Tap any board to read it full-screen.</p>
       </div>
 
+      <article class="work-item lead-case">
+        <div class="meta">
+          <span class="no">Lead case</span>
+          <h3>Jaiye Travellers</h3>
+          <span class="kind">Travel brand · Full brand identity</span>
+          <p class="line">I handled Jaiye Travellers end to end, from the logo concept through the full identity to the social system it publishes with. This is the brand I have built from the ground up, and it still carries one look everywhere it shows up.</p>
+          <ul class="lead-list">
+            <li><b>Logo</b><span>Primary, reversed and mono mark</span></li>
+            <li><b>Colour</b><span>Jaiye Royal, Journey Orange, Violet Sky</span></li>
+            <li><b>Type</b><span>Hexco for display, Poppins for body</span></li>
+            <li><b>In use</b><span>Apparel, travel kit, stationery, signage, socials</span></li>
+          </ul>
+        </div>
+        <figure><div class="pin">
+          <button class="board-btn" data-board="1" aria-label="Enlarge the Jaiye Travellers full brand identity board">
+            <img src="assets/36910596dc86.jpg" alt="Jaiye Travellers brand identity board: a traveller wearing the branded tee at the airport, primary, reversed and mono logo, colour palette, Hexco and Poppins typography, branded tote and passport holder, stationery and cards, social system, and office signage" width="1800" height="2920" loading="lazy">
+            <span class="zoom">Tap to enlarge</span>
+          </button>
+          <figcaption><span><b>Jaiye Travellers.</b> Full brand identity, logo to social system, handled end to end.</span><span>Tap to read it full-screen</span></figcaption>
+        </div></figure>
+      </article>
+
       <div class="work-grid">
-        <article class="work-item">
-          <div class="meta">
-            <span class="no">01</span>
-            <h3>Jaiye Travellers</h3>
-            <span class="kind">Travel brand · Identity + social system</span>
-            <p class="line">A new group-travel brand needed a joyful identity and a social system that could explain the offer, build trust, and keep every month feeling like an invitation.</p>
-          </div>
-          <figure><div class="pin">
-            <button class="board-btn" data-board="1" aria-label="Enlarge the Jaiye Travellers brand board">
-              <img src="assets/79f2df5d3b92.jpg" alt="Jaiye Travellers brand board: logo reveal, services, mission, why choose us, and monthly social designs" width="3000" height="2624" loading="lazy">
-              <span class="zoom">Tap to enlarge</span>
-            </button>
-            <figcaption><span><b>Jaiye Travellers.</b> Six pieces.</span><span>Logo reveal to monthly socials</span></figcaption>
-          </div></figure>
-        </article>
 
         <article class="work-item">
           <div class="meta">
-            <span class="no">02</span>
+            <span class="no">01</span>
             <h3>Bundo Enterprise</h3>
             <span class="kind">Business services · Identity + campaign flyers</span>
             <p class="line">A registration and passport services business needed to look established and trustworthy, with flyers that make a long service list easy to scan and act on.</p>
@@ -407,7 +428,7 @@ dialog#lightbox::backdrop{background:rgba(32,17,5,.97)}
 
         <article class="work-item">
           <div class="meta">
-            <span class="no">03</span>
+            <span class="no">02</span>
             <h3>Cineflicks</h3>
             <span class="kind">Entertainment · Launch socials</span>
             <p class="line">A watch-to-earn film platform needed a launch that could tease first and explain second, in a look bold enough to stop the scroll.</p>
@@ -423,7 +444,7 @@ dialog#lightbox::backdrop{background:rgba(32,17,5,.97)}
 
         <article class="work-item">
           <div class="meta">
-            <span class="no">04</span>
+            <span class="no">03</span>
             <h3>RCCG Redemption House Youth Church</h3>
             <span class="kind">Youth church · Event campaigns</span>
             <p class="line">A youth church needed event flyers with real energy, where the date, time and venue land at a glance and the theme carries the invitation.</p>
@@ -566,7 +587,7 @@ dialog#lightbox::backdrop{background:rgba(32,17,5,.97)}
 
   var boards=[
     {src:'assets/bd365702d09d.jpg',title:'Selected work — overview',alt:'Overview board: fifteen brand design pieces across four brands'},
-    {src:'assets/79f2df5d3b92.jpg',title:'Jaiye Travellers',alt:'Jaiye Travellers brand board, six pieces'},
+    {src:'assets/36910596dc86.jpg',title:'Jaiye Travellers — full brand identity',alt:'Jaiye Travellers brand identity board: logo system, colour palette, Hexco and Poppins typography, apparel, travel kit, stationery, signage and social system'},
     {src:'assets/21441d4366ec.jpg',title:'Bundo Enterprise',alt:'Bundo Enterprise brand board, five pieces'},
     {src:'assets/02b6ff85f481.jpg',title:'Cineflicks',alt:'Cineflicks brand board, two pieces'},
     {src:'assets/62e76880703d.jpg',title:'RCCG Redemption House Youth Church',alt:'RCCG Redemption House Youth Church event board, two pieces'}
